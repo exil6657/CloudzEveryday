@@ -1,0 +1,40 @@
+# Gradle and build outputs
+.gradle/
+build/
+out/
+classes/
+
+# Loom development runs
+run/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# OS/editor leftovers
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+*.swo
+
+# JVM diagnostics
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Local/private media and recordings (future media systems)
+media/private/
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.flac
